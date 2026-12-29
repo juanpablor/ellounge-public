@@ -1,0 +1,1 @@
+(self.webpackChunkCaribbean_Vibes_Latin_Club=self.webpackChunkCaribbean_Vibes_Latin_Club||[]).push([[522],{8522:function(){}}]);
